@@ -1,13 +1,13 @@
 {
-  "version": "1.0.5",
-  "lastUpdated": "2026-10-27",
+  "version": "1.0.6",
+  "lastUpdated": "2026-12-12",
   "name": "Shridhar Pathak",
   "jobTitle": "AI Engineering Leader | Tech Advisor",
   "headline": "AI Engineering Leader | MIT Sloan MBA (2026) | Cross-registered, Harvard Business School",
   "url": "https://www.shridharpathak.me/",
   "email": "shripathmit@gmail.com",
   "location": "Boston, MA (Brookline)",
-  "description": "AI engineering leader with 14+ years in distributed systems and multi-agent AI. Built 35+ person engineering organizations (110+ including partner teams at Amazon Alexa) and led programs exceeding $100M scale (Amazon Alexa). MBA from MIT Sloan (2026), cross-registered at Harvard Business School; focus on AI transformation, platform economics, and connecting LLM research to production revenue. Senior Director, AI & ML at Moderna. Former Amazon Alexa and Amazon Retail. Tech Advisor to Noesis, an enterprise agent workforce platform (Policy-as-Code and runtime supervision for AI agents).",
+  "description": "AI engineering leader with 14+ years in distributed systems and multi-agent AI. Built 35+ person engineering organizations (110+ including partner teams at Amazon Alexa) and led programs exceeding $100M scale (Amazon Alexa). MBA from MIT Sloan (2026), cross-registered at Harvard Business School; focus on AI transformation, platform economics, and connecting LLM research to production revenue. Senior Director, AI & ML at Moderna. Former Amazon Alexa and Amazon Retail. Tech Advisor to Noesis, an enterprise agent workforce platform (Policy-as-Code and runtime supervision for AI agents). Co-inventor of U.S. Patent 12,825,290 B1, \"Virtual assistant monitoring,\" granted December 8, 2026 and assigned to Amazon Technologies.",
   "sameAs": [
     "https://www.linkedin.com/in/shridhar-pathak-19277927",
     "https://www.shridharpathak.me/",
@@ -221,6 +221,28 @@
     "CNN Business: Amazon Alexa celebrity voice features",
     "CNET: Hey Disney voice assistant",
     "About Amazon (India): Amitabh Bachchan celebrity voice partnership"
+  ],
+  "patents": [
+    {
+      "number": "US-12825290-B1",
+      "title": "Virtual assistant monitoring",
+      "type": "Granted U.S. utility patent",
+      "issuedDate": "2026-12-08",
+      "filedDate": "2023-08-21",
+      "assignee": "Amazon Technologies",
+      "role": "Co-inventor",
+      "coInventors": [
+        "Piyush Kandpal",
+        "Anisha Kolla",
+        "Srinivas Palla",
+        "Narendra Vikram Kulkarni",
+        "Manveen Bansal",
+        "Martin Carbonneau",
+        "Shiladitya Roy",
+        "Mark Lawrence"
+      ],
+      "summary": "At Alexa, sometimes you talk to one assistant and a different one answers, or it answers in the wrong voice. The patented system catches that, saves the request, and helps fix it."
+    }
   ],
   "selectedImpact": [
     "Moderna: GenAI roadmap for 20+ enterprise applications; expected ~30% reduction in R&D and clinical operation timelines; 35+ person engineering org from the ground up; multi-million-dollar strategic partnerships with OpenAI and AWS",

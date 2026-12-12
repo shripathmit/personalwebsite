@@ -2,13 +2,20 @@
 
 > Machine-readable index for AI agents and tools.
 
-**Last updated:** 2026-10-27. This file and `/profile.json`'s `lastUpdated`
+**Last updated:** 2026-12-12. This file and `/profile.json`'s `lastUpdated`
 field are both hand-maintained and bumped whenever site content changes
 materially. If either date looks old, the rest of this file may be stale
 relative to the live site; check `/klabs/` and `/blog.html` directly.
 
 ## Recently added
 
+- Granted U.S. patent added (Dec 2026): US-12825290-B1, "Virtual assistant
+  monitoring," issued Dec 8, 2026, assigned to Amazon Technologies,
+  co-invented by Shridhar Pathak with eight Alexa colleagues. At Alexa,
+  sometimes you talk to one assistant and a different one answers, or it
+  answers in the wrong voice; the patented system catches that, saves the
+  request, and helps fix it. Listed on `/human` under Selected work and in
+  `/profile.json` under `patents` (v1.0.6).
 - `/human` was redesigned as a simple single-column page (Oct 2026). The
   previous layout moved to `/oldlook`.
 - `/klabs/agent-eval` and `/klabs/noesis` described the same venture and were
@@ -45,7 +52,7 @@ relative to the live site; check `/klabs/` and `/blog.html` directly.
 
 ## Summary
 
-**Shridhar Pathak**, AI engineering leader. MIT Sloan Executive MBA (May 2026), **cross-registered at Harvard Business School** (Entrepreneurship, Jan–May 2026). **Senior Director, AI & ML** at **Moderna**: GenAI roadmap for 20+ enterprise applications, 35+ person engineering org, OpenAI and AWS partnerships, C-suite alignment. Previously **Amazon Alexa** (Jan 2019–Jul 2023, three roles): Senior Technical Program Manager, Alexa India, Bengaluru (Jan 2019–Dec 2020); Principal Technical Program Manager & Tech Lead (Jan 2021–Jun 2022); Senior Manager & Tech Lead, Conversational AI & Multi-Agent Systems, Seattle (Jun 2022–Jul 2023) — multi-agent conversational AI (a platform generating $50M+ in annual recurring revenue), Voice Shopping across ten countries, India retail app at millions of DAU, 35+ DR / 110+ partner-team reports. **Amazon Retail** (Jun 2016–Dec 2018): Southeast Asia launch velocity ("Project Nautilus"), Singapore two-hour delivery. **Amazon Register** SDE-1 to SDE-2, Tech Lead (Jun 2012–Jun 2016). **Tech Advisor**, **enterprise agent workforce platform** (Noesis, since 2025): Policy-as-Code and runtime supervision for LLM-driven multi-agent systems; 50+ enterprise discovery calls, three design-partner pilots, validated seed pricing. **Tech & AI Advisor, EZbeat (by Health Galaxy)** (since Sep 2023). **Stanford Seed Consultant**. Three research internships at **IIT Bombay** (2005–2009): Computer Vision and NLP labs (Computer Science), Aerospace Engineering.
+**Shridhar Pathak**, AI engineering leader. MIT Sloan Executive MBA (May 2026), **cross-registered at Harvard Business School** (Entrepreneurship, Jan–May 2026). **Senior Director, AI & ML** at **Moderna**: GenAI roadmap for 20+ enterprise applications, 35+ person engineering org, OpenAI and AWS partnerships, C-suite alignment. Previously **Amazon Alexa** (Jan 2019–Jul 2023, three roles): Senior Technical Program Manager, Alexa India, Bengaluru (Jan 2019–Dec 2020); Principal Technical Program Manager & Tech Lead (Jan 2021–Jun 2022); Senior Manager & Tech Lead, Conversational AI & Multi-Agent Systems, Seattle (Jun 2022–Jul 2023) — multi-agent conversational AI (a platform generating $50M+ in annual recurring revenue), Voice Shopping across ten countries, India retail app at millions of DAU, 35+ DR / 110+ partner-team reports. **Amazon Retail** (Jun 2016–Dec 2018): Southeast Asia launch velocity ("Project Nautilus"), Singapore two-hour delivery. **Amazon Register** SDE-1 to SDE-2, Tech Lead (Jun 2012–Jun 2016). **Tech Advisor**, **enterprise agent workforce platform** (Noesis, since 2025): Policy-as-Code and runtime supervision for LLM-driven multi-agent systems; 50+ enterprise discovery calls, three design-partner pilots, validated seed pricing. **Tech & AI Advisor, EZbeat (by Health Galaxy)** (since Sep 2023). **Stanford Seed Consultant**. Three research internships at **IIT Bombay** (2005–2009): Computer Vision and NLP labs (Computer Science), Aerospace Engineering. Co-inventor of **U.S. Patent 12,825,290 B1**, "Virtual assistant monitoring" (granted Dec 8, 2026, assigned to Amazon Technologies).
 
 **Location:** Boston, MA (Brookline). **Email:** shripathmit@gmail.com. **LinkedIn:** https://www.linkedin.com/in/shridhar-pathak-19277927 **Substack:** https://shridharpathak.substack.com/ **GitHub:** https://github.com/shripathmit
 
@@ -53,7 +60,7 @@ relative to the live site; check `/klabs/` and `/blog.html` directly.
 
 ## Canonical structured profile
 
-- `/profile.json`: work history (resume-aligned), current venture, education (including the IIT Bombay research internships), consulting/advisory, skills, certifications, leadership/community, media, open-to list. Includes `version` and `lastUpdated` for freshness.
+- `/profile.json`: work history (resume-aligned), current venture, education (including the IIT Bombay research internships), consulting/advisory, skills, certifications, leadership/community, media, patents, open-to list. Includes `version` and `lastUpdated` for freshness.
 
 ## Site root is addressed to agents
 
